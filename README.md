@@ -9,18 +9,26 @@ Desenvolvo aplicações web e automações para problemas do dia a dia, como ven
 
 ## Atividade no GitHub
 
-| Repositórios públicos na conta | Pull requests públicos criados | Pull requests públicos integrados | Issues públicas abertas por mim |
+<p align="center">
+  <a href="https://github.com/JoseLuiz095?tab=overview"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=JoseLuiz095&amp;theme=github_dark"><img width="46%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=JoseLuiz095&amp;theme=github" alt="Estatísticas do GitHub: commits, pull requests, issues e estrelas"></picture></a>
+  <a href="https://github.com/JoseLuiz095?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=JoseLuiz095&amp;theme=github_dark"><img width="46%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=JoseLuiz095&amp;theme=github" alt="Gráfico das linguagens mais usadas nos repositórios analisados"></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/JoseLuiz095?tab=overview#contribution-graph"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JoseLuiz095&amp;theme=github_dark"><img width="94%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JoseLuiz095&amp;theme=github" alt="Gráfico do histórico de contribuições ao longo do ano"></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/JoseLuiz095?tab=overview#contribution-graph"><picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=JoseLuiz095&amp;theme=github-dark-blue&amp;locale=pt_BR"><img width="65%" src="https://streak-stats.demolab.com/?user=JoseLuiz095&amp;theme=default&amp;locale=pt_BR" alt="Total de contribuições, sequência atual e maior sequência"></picture></a>
+</p>
+
+[Calendário interativo de contribuições](https://github.com/JoseLuiz095?tab=overview#contribution-graph) · [Busca de commits](https://github.com/search?q=author%3AJoseLuiz095&type=commits) · [Pull requests públicos](https://github.com/search?q=author%3AJoseLuiz095+is%3Apr+is%3Apublic&type=pullrequests) · [Issues públicas](https://github.com/search?q=author%3AJoseLuiz095+is%3Aissue+is%3Apublic&type=issues)
+
+| Repositórios públicos | PRs públicos criados | PRs públicos integrados | Issues públicas de minha autoria |
 | :---: | :---: | :---: | :---: |
 | **61** | **422** | **416** | **9** |
 
-<sub>Contagem verificada em 13/12/2026. Os números de pull requests e issues abrangem os repositórios públicos pesquisáveis no GitHub em que fui autor, incluindo projetos de outros perfis. As issues incluem as abertas e as já encerradas.</sub>
-
-| Painel do GitHub | O que dá para explorar |
-| --- | --- |
-| [Calendário de contribuições](https://github.com/JoseLuiz095?tab=overview#contribution-graph) | Consulte diferentes anos, selecione um dia e veja a atividade na linha do tempo do perfil. |
-| [Pull requests públicos](https://github.com/search?q=author%3AJoseLuiz095+is%3Apr+is%3Apublic&type=pullrequests) · [Integrados](https://github.com/search?q=author%3AJoseLuiz095+is%3Apr+is%3Amerged+is%3Apublic&type=pullrequests) | Abra cada PR para consultar mudanças, discussão e histórico de integração. |
-| [Issues públicas](https://github.com/search?q=author%3AJoseLuiz095+is%3Aissue+is%3Apublic&type=issues) | Consulte os registros e filtre por estado ou repositório. |
-| [Busca de commits públicos](https://github.com/search?q=author%3AJoseLuiz095&type=commits) | Explore os commits indexados pelo GitHub. Cada repositório também tem seu próprio histórico. |
+<sub>Contagem pública verificada em 13/12/2026. Os cartões exibem os dados de contribuição disponíveis para cada serviço e podem usar períodos diferentes. Clique nos gráficos para explorar a atividade no GitHub.</sub>
 
 ## Projetos
 

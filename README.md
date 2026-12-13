@@ -1,23 +1,51 @@
+# José Luiz
 
-## Olá! Eu sou o José Luiz 🖐️
+**Desenvolvedor web | React, TypeScript e SaaS multiloja**  
+Linhares, ES · Formação em Tecnologia em Sistemas para Internet
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joseluiz095/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/joseluiz095/?hl=pt-br)
+Desenvolvo o **VendeWeb**, uma plataforma de catálogos e gestão de vendas para pequenos negócios. Atuo da interface ao banco de dados, com atenção especial a fluxos de compra no celular, regras de estoque e testes automatizados. Minha experiência em suporte N1/N2 em ambientes da Petrobras e da UPA Infantil de Linhares também faz parte de como trabalho: investigo falhas, reproduzo problemas e acompanho correções.
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joseluiz095/)
+[![VendeWeb](https://img.shields.io/badge/VendeWeb-0F766E?style=for-the-badge)](https://www.vendeweb.com.br/)
 
-![JoseLuiz095 GitHub stats](https://github-readme-stats.vercel.app/api?username=JoseLuiz095&show_icons=true&theme=gruvbox&count_private=true) 
+## VendeWeb em números
 
-## Tecnologias que eu uso no meu dia
+| Commits na branch principal | Pull requests criados | Pull requests integrados |
+| :---: | :---: | :---: |
+| **1.294** | **377** | **375** |
 
-<div style="display: inline_block">
-  <img align="center" alt="HTML" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img align="center" alt="CSS" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img align="center" alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img align="center" alt="Bootstrap" src="https://img.shields.io/badge/Bootstrap-9400D3?style=for-the-badge&logo=bootstrap&logoColor=white" />
-  <img align="center" alt="Python" src="https://img.shields.io/badge/Python-000fff?style=for-the-badge&logo=python&logoColor=white" />
-  <img align="center" alt="Selenium" src="https://img.shields.io/badge/Selenium-B22222?style=for-the-badge&logo=selenium&logoColor=white" />
-  <img align="center" alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-</div><br/>
+<sub>Contagem verificada em 13/12/2026. Os números correspondem à minha autoria no repositório VendeWeb. A contagem de commits considera o histórico da branch principal, incluindo commits de integração atribuídos à minha conta.</sub>
 
-Desenvolvedor de Software apaixonado por novas tecnologias, com amplo conhecimento em diversas linguagens de programação. Iniciando minha jornada em 2020, sou um entusiasta em constante aprendizado, adquirindo habilidades dia após dia. 
-Tenho uma forte habilidade autodidata em informática e sou capaz de desempenhar várias tarefas com competência, enquanto mantenho uma comunicação abrangente. Meu objetivo é aplicar meu conhecimento e experiência para desenvolver soluções inovadoras e contribuir para projetos de impacto na área de desenvolvimento de software.
+[Histórico de commits](https://github.com/JoseLuiz095/vendeweb/commits/main/?author=JoseLuiz095) · [Pull requests](https://github.com/JoseLuiz095/vendeweb/pulls?q=is%3Apr+author%3AJoseLuiz095) · [Repositório VendeWeb](https://github.com/JoseLuiz095/vendeweb)
+
+## O que desenvolvi em 2026
+
+| Área | Trabalho no VendeWeb |
+| --- | --- |
+| **Catálogo e vendas** | Evolução do fluxo de compra no celular, da venda presencial e das regras de estoque e encomenda. |
+| **Impressão 3D** | Precificação por peça e por lote, considerando material, energia e depreciação. Aperfeiçoamento do fluxo de importação de modelos 3D e reaproveitamento de projetos no catálogo. |
+| **Plataforma multiloja** | Painel de administração, configurações por segmento e fluxos de provisionamento e demonstração. |
+| **Qualidade e operação** | Testes de carrinho, disponibilidade, estoque e fluxos críticos. Trabalho com Supabase, PostgreSQL e deploy na Cloudflare. |
+
+[Exemplo de PR · Calculadora 3D](https://github.com/JoseLuiz095/vendeweb/pull/377) · [Site público do VendeWeb](https://www.vendeweb.com.br/)
+
+## Atividade no GitHub
+
+[![Histórico de contribuições ao longo do ano](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JoseLuiz095&theme=github_dark)](https://github.com/JoseLuiz095?tab=overview)
+
+[![Estatísticas do perfil: commits, pull requests, issues e estrelas](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=JoseLuiz095&theme=github_dark)](https://github.com/JoseLuiz095?tab=overview)
+[![Distribuição de linguagens nos repositórios](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=JoseLuiz095&theme=github_dark)](https://github.com/JoseLuiz095?tab=repositories)
+
+[![Gráfico diário de contribuições recentes](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=JoseLuiz095&theme=high-contrast&hide_title=true&area=true)](https://github.com/JoseLuiz095?tab=overview)
+
+[Calendário de contribuições do GitHub](https://github.com/JoseLuiz095?tab=overview#contribution-graph) · [PRs públicos](https://github.com/search?q=author%3AJoseLuiz095+is%3Apr+is%3Apublic&type=pullrequests) · [Issues públicas](https://github.com/search?q=author%3AJoseLuiz095+is%3Aissue+is%3Apublic&type=issues)
+
+<sub>Os gráficos se atualizam conforme os dados do perfil disponíveis para cada serviço. O painel de linguagens mostra a distribuição nos repositórios analisados.</sub>
+
+## Tecnologias
+
+| Frontend | Dados e infraestrutura | Qualidade e colaboração |
+| --- | --- | --- |
+| React, TypeScript, JavaScript, Vite | Supabase, PostgreSQL, Cloudflare Workers | Playwright, Git, GitHub |
+
+**Aberto a oportunidades em desenvolvimento web.** [Entre em contato pelo LinkedIn](https://www.linkedin.com/in/joseluiz095/).

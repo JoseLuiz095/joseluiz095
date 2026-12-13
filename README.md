@@ -1,51 +1,44 @@
 # José Luiz
 
-**Desenvolvedor web | React, TypeScript e SaaS multiloja**  
+**Desenvolvedor web | Aplicações, automação e produtos digitais**  
 Linhares, ES · Formação em Tecnologia em Sistemas para Internet
 
-Desenvolvo o **VendeWeb**, uma plataforma de catálogos e gestão de vendas para pequenos negócios. Atuo da interface ao banco de dados, com atenção especial a fluxos de compra no celular, regras de estoque e testes automatizados. Minha experiência em suporte N1/N2 em ambientes da Petrobras e da UPA Infantil de Linhares também faz parte de como trabalho: investigo falhas, reproduzo problemas e acompanho correções.
+Desenvolvo aplicações web e automações para problemas do dia a dia, como vender por catálogo, organizar tarefas e custos ou simplificar rotinas administrativas. Minha experiência em suporte técnico N1/N2 em ambientes da Petrobras e da UPA Infantil de Linhares me ajuda a investigar falhas, entender como as pessoas usam os sistemas e acompanhar correções.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joseluiz095/)
-[![VendeWeb](https://img.shields.io/badge/VendeWeb-0F766E?style=for-the-badge)](https://www.vendeweb.com.br/)
-
-## VendeWeb em números
-
-| Commits na branch principal | Pull requests criados | Pull requests integrados |
-| :---: | :---: | :---: |
-| **1.294** | **377** | **375** |
-
-<sub>Contagem verificada em 13/12/2026. Os números correspondem à minha autoria no repositório VendeWeb. A contagem de commits considera o histórico da branch principal, incluindo commits de integração atribuídos à minha conta.</sub>
-
-[Histórico de commits](https://github.com/JoseLuiz095/vendeweb/commits/main/?author=JoseLuiz095) · [Pull requests](https://github.com/JoseLuiz095/vendeweb/pulls?q=is%3Apr+author%3AJoseLuiz095) · [Repositório VendeWeb](https://github.com/JoseLuiz095/vendeweb)
-
-## O que desenvolvi em 2026
-
-| Área | Trabalho no VendeWeb |
-| --- | --- |
-| **Catálogo e vendas** | Evolução do fluxo de compra no celular, da venda presencial e das regras de estoque e encomenda. |
-| **Impressão 3D** | Precificação por peça e por lote, considerando material, energia e depreciação. Aperfeiçoamento do fluxo de importação de modelos 3D e reaproveitamento de projetos no catálogo. |
-| **Plataforma multiloja** | Painel de administração, configurações por segmento e fluxos de provisionamento e demonstração. |
-| **Qualidade e operação** | Testes de carrinho, disponibilidade, estoque e fluxos críticos. Trabalho com Supabase, PostgreSQL e deploy na Cloudflare. |
-
-[Exemplo de PR · Calculadora 3D](https://github.com/JoseLuiz095/vendeweb/pull/377) · [Site público do VendeWeb](https://www.vendeweb.com.br/)
+[LinkedIn](https://www.linkedin.com/in/joseluiz095/) · [Todos os repositórios](https://github.com/JoseLuiz095?tab=repositories)
 
 ## Atividade no GitHub
 
-[![Histórico de contribuições ao longo do ano](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JoseLuiz095&theme=github_dark)](https://github.com/JoseLuiz095?tab=overview)
+| Repositórios públicos na conta | Pull requests públicos criados | Pull requests públicos integrados | Issues públicas abertas por mim |
+| :---: | :---: | :---: | :---: |
+| **61** | **422** | **416** | **9** |
 
-[![Estatísticas do perfil: commits, pull requests, issues e estrelas](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=JoseLuiz095&theme=github_dark)](https://github.com/JoseLuiz095?tab=overview)
-[![Distribuição de linguagens nos repositórios](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=JoseLuiz095&theme=github_dark)](https://github.com/JoseLuiz095?tab=repositories)
+<sub>Contagem verificada em 13/12/2026. Os números de pull requests e issues abrangem os repositórios públicos pesquisáveis no GitHub em que fui autor, incluindo projetos de outros perfis. As issues incluem as abertas e as já encerradas.</sub>
 
-[![Gráfico diário de contribuições recentes](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=JoseLuiz095&theme=high-contrast&hide_title=true&area=true)](https://github.com/JoseLuiz095?tab=overview)
+| Painel do GitHub | O que dá para explorar |
+| --- | --- |
+| [Calendário de contribuições](https://github.com/JoseLuiz095?tab=overview#contribution-graph) | Consulte diferentes anos, selecione um dia e veja a atividade na linha do tempo do perfil. |
+| [Pull requests públicos](https://github.com/search?q=author%3AJoseLuiz095+is%3Apr+is%3Apublic&type=pullrequests) · [Integrados](https://github.com/search?q=author%3AJoseLuiz095+is%3Apr+is%3Amerged+is%3Apublic&type=pullrequests) | Abra cada PR para consultar mudanças, discussão e histórico de integração. |
+| [Issues públicas](https://github.com/search?q=author%3AJoseLuiz095+is%3Aissue+is%3Apublic&type=issues) | Consulte os registros e filtre por estado ou repositório. |
+| [Busca de commits públicos](https://github.com/search?q=author%3AJoseLuiz095&type=commits) | Explore os commits indexados pelo GitHub. Cada repositório também tem seu próprio histórico. |
 
-[Calendário de contribuições do GitHub](https://github.com/JoseLuiz095?tab=overview#contribution-graph) · [PRs públicos](https://github.com/search?q=author%3AJoseLuiz095+is%3Apr+is%3Apublic&type=pullrequests) · [Issues públicas](https://github.com/search?q=author%3AJoseLuiz095+is%3Aissue+is%3Apublic&type=issues)
+## Projetos
 
-<sub>Os gráficos se atualizam conforme os dados do perfil disponíveis para cada serviço. O painel de linguagens mostra a distribuição nos repositórios analisados.</sub>
+| Área | Projetos e código |
+| --- | --- |
+| **Aplicações para negócios** | [VendeWeb](https://github.com/JoseLuiz095/vendeweb) · [Painel Comercial](https://github.com/JoseLuiz095/painelcomercial) · [Intraweb Móveis Linhares](https://github.com/JoseLuiz095/intraweb-moveislinhares) |
+| **Finanças e orçamento** | [Sistema Financeiro](https://github.com/JoseLuiz095/Sistema-financeiro) · [OrçaFácil](https://github.com/JoseLuiz095/orcaFacil) · [Conciliação Mercado Pago](https://github.com/JoseLuiz095/Converso-de-conciliacao-do-mercado-pago) |
+| **Automação** | [Automação Requisitante](https://github.com/JoseLuiz095/Automacao-Requisitante) · [Pesquisa em PDF](https://github.com/JoseLuiz095/Pesquisa-PDF) · [Catálogo com Selenium](https://github.com/JoseLuiz095/Catlog-automatizado---selenium) |
+| **Sites e portfólio** | [Site UPA Infantil](https://github.com/JoseLuiz095/Site-UpaInfantil) · [Portfólio Basquete AEEL](https://github.com/JoseLuiz095/portfolio-basquete-aeel) · [Barbearia Diniz](https://github.com/JoseLuiz095/barbearia-diniz) |
+| **Interfaces, APIs e estudos** | [Lista de tarefas](https://github.com/JoseLuiz095/lista-de-tarefa) · [API de tarefas](https://github.com/JoseLuiz095/backend-lista-de-tarefa-) · [Movies Lib](https://github.com/JoseLuiz095/movies_lib) · [FlutterApp](https://github.com/JoseLuiz095/FlutterApp) · [Quiz](https://github.com/JoseLuiz095/quiz) |
 
-## Tecnologias
+[Ver a lista completa, com filtros de linguagem e tipo](https://github.com/JoseLuiz095?tab=repositories)
 
-| Frontend | Dados e infraestrutura | Qualidade e colaboração |
-| --- | --- | --- |
-| React, TypeScript, JavaScript, Vite | Supabase, PostgreSQL, Cloudflare Workers | Playwright, Git, GitHub |
+## Tecnologia e experiência
 
-**Aberto a oportunidades em desenvolvimento web.** [Entre em contato pelo LinkedIn](https://www.linkedin.com/in/joseluiz095/).
+- **Desenvolvimento web** · React, TypeScript, JavaScript, HTML, CSS e Vite.
+- **Dados e infraestrutura** · Supabase, PostgreSQL e Cloudflare Workers.
+- **Automação e testes** · Python, Selenium e Playwright.
+- **Produto e operação** · Catálogo, pedidos e estoque, precificação de impressão 3D, automação de rotinas e suporte técnico.
+
+**Aberto a oportunidades em desenvolvimento de software.** [Entre em contato pelo LinkedIn](https://www.linkedin.com/in/joseluiz095/).

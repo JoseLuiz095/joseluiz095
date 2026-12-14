@@ -3,6 +3,8 @@
 **Desenvolvedor web | Aplicações, automação e produtos digitais**  
 Linhares, ES · Formação em Tecnologia em Sistemas para Internet
 
+Atualmente atuo na área de programação na **Móveis Linhares**.
+
 Desenvolvo aplicações web e automações para problemas do dia a dia, como vender por catálogo, organizar tarefas e custos ou simplificar rotinas administrativas. Minha experiência em suporte técnico N1/N2 em ambientes da Petrobras e da UPA Infantil de Linhares me ajuda a investigar falhas, entender como as pessoas usam os sistemas e acompanhar correções.
 
 [LinkedIn](https://www.linkedin.com/in/joseluiz095/) · [Todos os repositórios](https://github.com/JoseLuiz095?tab=repositories)
